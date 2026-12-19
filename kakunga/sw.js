@@ -1,7 +1,7 @@
 "use strict";
 /* Kakunga service worker: cache solo della shell dell'app.
    I dati Supabase sono sempre network-first/no-store, mai dalla cache. */
-const CACHE = "kakunga-shell-v5";
+const CACHE = "kakunga-shell-v6";
 const SHELL = [
   "./",
   "index.html",
